@@ -1,6 +1,6 @@
 # GPS Route Planner
 
-Search for two places on the map, see the driving route with its distance and time, and save it to use again. This is the web app; the API is in [DTC_GPS_BACK_END](https://github.com/Totoland1101/DTC_GPS_BACK_END).
+Search for two places on the map, see the driving route with its distance and time, and save it to use again. I built it as a take-home test. This is the web app; the API is in [DTC_GPS_BACK_END](https://github.com/Totoland1101/DTC_GPS_BACK_END).
 
 ## What it does
 
