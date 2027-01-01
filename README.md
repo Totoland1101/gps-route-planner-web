@@ -1,6 +1,6 @@
 # GPS Route Planner
 
-Search for two places on the map, see the driving route with its distance and time, and save it to use again. I built it as a take-home test. This is the web app; the API is in [DTC_GPS_BACK_END](https://github.com/Totoland1101/DTC_GPS_BACK_END).
+Search for two places on the map, see the driving route with its distance and time, and save it to use again. I built it as a take-home test. This is the web app; the API is in [gps-route-planner-api](https://github.com/Totoland1101/gps-route-planner-api).
 
 ## What it does
 
@@ -24,7 +24,7 @@ Next.js 16, React 19, Ant Design, Google Maps (`@vis.gl/react-google-maps`)
 
 ## Run it
 
-1. Start the [API](https://github.com/Totoland1101/DTC_GPS_BACK_END) first. It runs on port 4004.
+1. Start the [API](https://github.com/Totoland1101/gps-route-planner-api) first. It runs on port 4004.
 2. Get a Google Maps key with the Maps JavaScript, Places and Directions APIs turned on.
 3. Install and start the web app:
 
